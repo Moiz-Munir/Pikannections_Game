@@ -1,0 +1,10 @@
+{
+  "builds": [
+    { "src": "api/puzzle.py", "use": "@vercel/python" },
+    { "src": "package.json", "use": "@vercel/static-build", "config": { "distDir": "dist" } }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "api/puzzle.py" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}

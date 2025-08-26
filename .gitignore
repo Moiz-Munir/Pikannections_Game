@@ -10,3 +10,6 @@ node_modules/
 
 # Vercel
 .vercel/
+
+App.jsx
+main.jsx
