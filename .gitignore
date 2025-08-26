@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node (if you add frontend later)
+node_modules/
+
+# macOS / OS
+.DS_Store
+
+# Vercel
+.vercel/
